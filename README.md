@@ -1,6 +1,6 @@
-# Carlo D'Ambrosio
+# skunxicat
 
-I build things that shouldn't work, yet they do. Founder of [QL4B](https://github.com/ql4b), a systems and signals engineering studio. Barcelona.
+Carlo D'Ambrosio. I build things that shouldn't work, yet they do. Founder of [QL4B](https://github.com/ql4b), a systems and signals engineering studio. Barcelona.
 
 [ql4b.com](https://ql4b.com) · [cloudless.sh](https://cloudless.sh)
 
